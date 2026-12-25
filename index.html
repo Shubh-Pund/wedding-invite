@@ -77,6 +77,9 @@
     .toran {
       position: absolute; top: 0; left: 0; right: 0;
       pointer-events: none; z-index: 30;
+      /* swinging garland ends must not widen the page (caused sideways scroll on phones) */
+      overflow: hidden;
+      overflow: clip visible;
     }
 
     .side-ladi {
